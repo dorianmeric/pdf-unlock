@@ -66,3 +66,7 @@ docker run -e PORT=8080 -p 9000:8080 pdf-unlock
 
 - [qpdf-wasm](https://github.com/neslinesli93/qpdf-wasm) — QPDF compiled to WebAssembly
 - [Vite](https://vite.dev/)
+
+## License
+
+[MIT](LICENSE) © dorianmeric, Jonas Strassel

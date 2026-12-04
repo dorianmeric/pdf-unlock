@@ -2,7 +2,12 @@
 
 Remove password protection from PDF files entirely in your browser using WebAssembly.
 
-**[Live Demo](https://pdf-unlock.jonas-strassel.de/)**
+## 🔓 [Live Demo](https://dorianmeric.github.io/pdf-unlock/)
+
+Try it right now — no install, no signup, no upload:
+**<https://dorianmeric.github.io/pdf-unlock/>**
+
+Drop a PDF on the page and it is unlocked locally in your browser.
 
 ## Features
 
@@ -20,7 +25,9 @@ npm run dev
 
 ## Deployment
 
-Pushes to `main` automatically deploy to GitHub Pages via the included workflow.
+Pushes to `main` automatically deploy to GitHub Pages via the included workflow
+(`.github/workflows/deploy.yml`), which builds `dist/` and publishes it to
+<https://dorianmeric.github.io/pdf-unlock/>.
 
 ### Docker
 

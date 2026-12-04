@@ -29,6 +29,9 @@ Pushes to `main` automatically deploy to GitHub Pages via the included workflow
 (`.github/workflows/deploy.yml`), which builds `dist/` and publishes it to
 <https://dorianmeric.github.io/pdf-unlock/>.
 
+To redeploy without a code change, open *Actions → Deploy to GitHub Pages →
+Run workflow*.
+
 ### Docker
 
 ```bash

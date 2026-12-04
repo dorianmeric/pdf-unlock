@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light dark" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔓</text></svg>" />
+    <link rel="icon" type="image/svg+xml" href="./logo.svg" />
     <title>PDF Unlock</title>
     <style>
       *,
@@ -114,7 +114,20 @@
       h1 {
         font-size: 1.5rem;
         font-weight: 600;
-        margin-bottom: 0.25rem;
+      }
+
+      .wordmark {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.55rem;
+        margin-bottom: 0.35rem;
+      }
+
+      .wordmark img {
+        display: block;
+        width: 3rem;
+        height: 3rem;
       }
 
       .subtitle {
@@ -411,7 +424,10 @@
     </a>
 
     <div class="card" id="card">
-      <h1>PDF Unlock</h1>
+      <div class="wordmark">
+        <img src="./logo.svg" alt="PDF Unlock logo" width="48" height="48" />
+        <h1>PDF Unlock</h1>
+      </div>
       <p class="subtitle">
         Drop PDFs to remove their protection — unlocked automatically
       </p>

@@ -1,6 +1,12 @@
-# PDF Unlock
+<p align="center">
+  <img src="logo.svg" alt="PDF Unlock logo" width="120" height="120" />
+</p>
 
-Remove password protection from PDF files entirely in your browser using WebAssembly.
+<h1 align="center">PDF Unlock</h1>
+
+<p align="center">
+  Remove password protection from PDF files entirely in your browser using WebAssembly.
+</p>
 
 ## 🔓 [Live Demo](https://dorianmeric.github.io/pdf-unlock/)
 
